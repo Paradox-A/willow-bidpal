@@ -523,8 +523,8 @@ function renderPkgFilters(){
   makeFilterChips('mode-filters', modes, activeModes, renderPkgs);
   makeFilterChips('cat-filters', cats, activeCats, renderPkgs);
   makeFilterChips('pkg-year-filters', yrs, activeYrs, renderPkgs);
-  // hide year filter row if single year selected
-  $('pkg-year-filters').parentElement.parentElement.style.display=yrs.length?'flex':'none';
+  // hide year filter row if only one year exists
+  $('pkg-year-filters').parentElement.style.display=yrs.length>1?'flex':'none';
 }
 
 function sortPkgs(key){
